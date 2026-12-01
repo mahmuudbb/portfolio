@@ -89,6 +89,15 @@
     .section-intro { margin-bottom: 0; color: var(--muted); }
     .about-panel { padding: 34px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); box-shadow: var(--shadow); }
     .about-panel p { max-width: 900px; margin: 0; color: #536176; font-size: 1.04rem; }
+    .research-card { padding: 30px; border: 1px solid var(--line); border-radius: 16px; background: var(--paper); box-shadow: 0 12px 36px rgba(23,32,51,.045); }
+    .research-meta { display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 15px; color: var(--accent); font-size: .76rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; }
+    .research-meta span + span::before { content: "·"; margin-right: 9px; color: var(--muted); }
+    .research-card h3 { max-width: 760px; margin: 0 0 12px; font-size: clamp(1.25rem, 2.5vw, 1.65rem); line-height: 1.35; letter-spacing: -.035em; }
+    .research-authors { margin: 0 0 6px; color: var(--ink); font-size: .94rem; font-weight: 600; }
+    .research-venue { margin: 0 0 16px; color: var(--muted); font-size: .9rem; }
+    .research-summary { max-width: 850px; margin: 0 0 20px; color: #536176; }
+    .research-link { display: inline-flex; align-items: center; gap: 8px; color: var(--accent); font-weight: 700; font-size: .9rem; text-decoration: none; }
+    .research-link:hover { text-decoration: underline; }
     .education-card { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 26px 30px; border: 1px solid var(--line); border-radius: 15px; background: var(--paper); }
     .education-card h3 { margin: 0 0 4px; font-size: 1.12rem; }
     .education-card p { margin: 0; color: var(--muted); }
@@ -172,6 +181,7 @@
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Expertise</a></li>
         <li><a href="#experience">Experience</a></li>
+        <li><a href="#research">Research</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#work">Focus areas</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -252,6 +262,24 @@
             </div>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section id="research">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Research &amp; publication</p>
+          <h2 class="section-title">Published research</h2>
+          <p class="section-intro">Peer-reviewed research in machine learning and natural language processing.</p>
+        </div>
+        <article class="research-card">
+          <div class="research-meta"><span>IEEE Conference Paper</span><span>2020</span></div>
+          <h3>A Novel Approach for E-mail Classification Using FastText</h3>
+          <p class="research-authors">R. Tahsin, M. H. Mozumder, S. A. Shahriyar, and M. A. S. Mollah</p>
+          <p class="research-venue">2020 IEEE Region 10 Symposium (TENSYMP), Dhaka, Bangladesh, pp. 1392–1395.</p>
+          <p class="research-summary">Proposes a machine-learning approach to multi-class email classification using FastText and evaluates its performance against a Convolutional Neural Network (CNN) on a custom dataset. The reported results show that FastText outperformed the CNN in the experiments described in the paper.</p>
+          <a class="research-link" href="https://ieeexplore.ieee.org/document/9230961/" target="_blank" rel="noopener noreferrer">View publication on IEEE Xplore <span aria-hidden="true">↗</span></a>
+        </article>
       </div>
     </section>
 
