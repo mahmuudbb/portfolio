@@ -1,436 +1,319 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mahmudul Hasan | Infrastructure & Storage Engineer</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-<style>
-
-/* RESET */
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
-
-html{
-    scroll-behavior:smooth;
-}
-
-body{
-    font-family:'Inter',sans-serif;
-    background:#f8fafc;
-    color:#334155;
-    line-height:1.7;
-}
-
-/* CONTAINER */
-.container{
-    width:92%;
-    max-width:1200px;
-    margin:auto;
-}
-
-/* NAV */
-nav{
-    background:#0f172a;
-    position:sticky;
-    top:0;
-    z-index:1000;
-}
-
-.nav-container{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding:18px 0;
-    position:relative;
-}
-
-.logo{
-    color:#fff;
-    font-size:1.2rem;
-    font-weight:700;
-}
-
-/* MENU */
-nav ul{
-    display:flex;
-    list-style:none;
-    gap:25px;
-}
-
-nav ul li a{
-    color:white;
-    text-decoration:none;
-    position:relative;
-}
-
-nav ul li a::after{
-    content:'';
-    position:absolute;
-    left:0;
-    bottom:-5px;
-    width:0;
-    height:2px;
-    background:#60a5fa;
-    transition:0.3s;
-}
-
-nav ul li a:hover::after{
-    width:100%;
-}
-
-/* HAMBURGER (FIXED) */
-.hamburger{
-    display:none;
-    font-size:28px;
-    color:white;
-    cursor:pointer;
-    user-select:none;
-}
-
-/* HIDE CHECKBOX */
-#menu-toggle{
-    display:none;
-}
-
-/* HERO */
-header{
-    background:linear-gradient(135deg,#0f172a,#1e293b);
-    color:white;
-    padding:80px 0;
-}
-
-.hero{
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    gap:60px;
-    flex-wrap:wrap;
-}
-
-.hero-text{
-    flex:1;
-}
-
-.hero-text h1{
-    font-size:3.2rem;
-}
-
-.hero-text h2{
-    color:#93c5fd;
-    margin:10px 0;
-}
-
-.hero-text p{
-    color:#cbd5e1;
-    max-width:600px;
-}
-
-/* IMAGE */
-.hero-image img{
-    width:280px;
-    height:280px;
-    border-radius:50%;
-    object-fit:cover;
-    border:6px solid rgba(255,255,255,0.15);
-    box-shadow:0 15px 35px rgba(0,0,0,0.3);
-}
-
-/* BUTTON */
-.btn{
-    display:inline-block;
-    margin-top:25px;
-    padding:12px 28px;
-    background:#2563eb;
-    color:white;
-    text-decoration:none;
-    border-radius:8px;
-}
-
-/* SECTIONS */
-section{
-    padding:80px 0;
-}
-
-.section-title{
-    text-align:center;
-    font-size:2.2rem;
-    margin-bottom:50px;
-    color:#0f172a;
-}
-
-/* CARDS */
-.skills,
-.projects{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
-    gap:25px;
-}
-
-.card{
-    background:white;
-    padding:25px;
-    border-radius:15px;
-    box-shadow:0 5px 20px rgba(0,0,0,0.08);
-}
-
-/* TIMELINE */
-.timeline-item{
-    background:white;
-    padding:25px;
-    margin-bottom:20px;
-    border-left:5px solid #2563eb;
-    border-radius:10px;
-}
-
-/* CONTACT */
-.contact{
-    text-align:center;
-}
-
-/* FOOTER */
-footer{
-    background:#0f172a;
-    color:white;
-    text-align:center;
-    padding:25px;
-}
-
-/* =========================
-   MOBILE MENU FIX (IMPORTANT)
-========================= */
-
-@media(max-width:768px){
-
-    .hamburger{
-        display:block;
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8fafc">
+  <meta name="description" content="Mahmudul Hasan — Infrastructure and Storage Engineer with experience in enterprise IT infrastructure, storage administration and systems operations.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mahmudul Hasan | Infrastructure & Storage Engineer">
+  <meta property="og:description" content="Enterprise IT infrastructure, storage administration and systems operations.">
+  <title>Mahmudul Hasan | Infrastructure &amp; Storage Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172033;
+      --muted: #647084;
+      --soft: #eef2f7;
+      --line: #e2e8f0;
+      --accent: #315efb;
+      --accent-soft: #edf2ff;
+      --paper: #ffffff;
+      --page: #f8fafc;
+      --radius: 18px;
+      --shadow: 0 16px 45px rgba(23, 32, 51, .06);
     }
-
-    nav ul{
-        position:fixed;
-        top:70px;
-        right:-100%;
-        width:260px;
-        height:100vh;
-        background:#0f172a;
-        flex-direction:column;
-        padding:30px 20px;
-        gap:20px;
-        transition:0.3s ease;
-        box-shadow:-10px 0 30px rgba(0,0,0,0.4);
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--ink);
+      font-family: "DM Sans", sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
     }
-
-    /* OPEN MENU */
-    nav ul.active{
-        right:0;
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+      outline: 3px solid rgba(49, 94, 251, .35);
+      outline-offset: 3px;
     }
-
-    .hero{
-        flex-direction:column-reverse;
-        text-align:center;
+    .container { width: min(1100px, calc(100% - 48px)); margin: 0 auto; }
+    .site-header {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(248, 250, 252, .9);
+      border-bottom: 1px solid rgba(226, 232, 240, .8);
+      backdrop-filter: blur(16px);
     }
-
-    .hero-text h1{
-        font-size:2.2rem;
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { text-decoration: none; font: 800 1.05rem "Manrope", sans-serif; letter-spacing: -.04em; }
+    .brand span { color: var(--accent); }
+    .nav-links { display: flex; align-items: center; gap: 30px; margin: 0; padding: 0; list-style: none; }
+    .nav-links a { color: var(--muted); font-size: .92rem; font-weight: 600; text-decoration: none; transition: color .2s; }
+    .nav-links a:hover, .nav-links a[aria-current="location"] { color: var(--accent); }
+    .menu-toggle {
+      display: none; border: 1px solid var(--line); background: var(--paper);
+      color: var(--ink); border-radius: 10px; width: 44px; height: 44px;
+      font-size: 1.25rem; cursor: pointer;
     }
-
-    .hero-image img{
-        width:200px;
-        height:200px;
+    .hero { padding: 94px 0 88px; }
+    .hero-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(230px, .65fr); align-items: center; gap: 72px; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--accent); font-size: .78rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
+    .eyebrow::before { content: ""; width: 24px; height: 1px; background: currentColor; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1, h2, h3 { font-family: "Manrope", sans-serif; letter-spacing: -.045em; }
+    h1 { max-width: 700px; margin: 18px 0 14px; font-size: clamp(2.7rem, 6vw, 4.8rem); line-height: 1.08; }
+    .hero-role { margin: 0 0 18px; color: #42516a; font: 700 clamp(1.05rem, 2vw, 1.35rem) "Manrope", sans-serif; letter-spacing: -.025em; }
+    .hero-copy { max-width: 620px; margin-bottom: 28px; color: var(--muted); font-size: 1.08rem; }
+    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+    .button { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; gap: 9px; padding: 0 19px; border: 1px solid var(--accent); border-radius: 10px; background: var(--accent); color: #fff; font-weight: 700; text-decoration: none; transition: transform .2s, box-shadow .2s, background .2s; }
+    .button:hover { transform: translateY(-2px); box-shadow: 0 9px 22px rgba(49, 94, 251, .18); }
+    .button.secondary { border-color: var(--line); background: var(--paper); color: var(--ink); }
+    .portrait-wrap { justify-self: end; position: relative; width: min(290px, 100%); }
+    .portrait-wrap::before { content: ""; position: absolute; inset: 18px -18px -18px 18px; border: 1px solid #cbd5e1; border-radius: 28px; }
+    .portrait { position: relative; display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 24px; background: var(--soft); box-shadow: var(--shadow); }
+    .location { margin: 25px 0 0; color: var(--muted); font-size: .9rem; }
+    .location span { color: #16a36a; margin-right: 7px; }
+    section { padding: 78px 0; }
+    .section-head { max-width: 650px; margin-bottom: 34px; }
+    .section-kicker { margin-bottom: 8px; color: var(--accent); font-size: .76rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
+    .section-title { margin-bottom: 12px; font-size: clamp(2rem, 4vw, 2.65rem); line-height: 1.2; }
+    .section-intro { margin-bottom: 0; color: var(--muted); }
+    .about-panel { padding: 34px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); box-shadow: var(--shadow); }
+    .about-panel p { max-width: 900px; margin: 0; color: #536176; font-size: 1.04rem; }
+    .skills-grid, .focus-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .info-card { min-height: 175px; padding: 24px; border: 1px solid var(--line); border-radius: 15px; background: var(--paper); transition: transform .2s, box-shadow .2s; }
+    .info-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+    .card-mark { display: inline-grid; width: 38px; height: 38px; place-items: center; margin-bottom: 17px; border-radius: 11px; background: var(--accent-soft); color: var(--accent); font-weight: 800; }
+    .info-card h3 { margin-bottom: 7px; font-size: 1.05rem; letter-spacing: -.025em; }
+    .info-card p { margin: 0; color: var(--muted); font-size: .92rem; }
+    .experience-list { display: grid; gap: 16px; }
+    .experience-card { display: grid; grid-template-columns: 190px 1fr; gap: 30px; padding: 27px 30px; border: 1px solid var(--line); border-radius: 15px; background: var(--paper); }
+    .date { color: var(--accent); font-size: .88rem; font-weight: 700; }
+    .experience-card h3 { margin: 0 0 4px; font-size: 1.2rem; }
+    .company { margin-bottom: 12px; color: var(--muted); font-weight: 600; }
+    .experience-card p:last-child { margin-bottom: 0; color: #536176; }
+    .focus-grid { grid-template-columns: repeat(3, 1fr); }
+    .focus-card { min-height: 185px; }
+    .focus-card p { line-height: 1.65; }
+    .contact-panel { display: grid; grid-template-columns: 1fr minmax(280px, .9fr); gap: 48px; padding: 38px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); box-shadow: var(--shadow); }
+    .contact-copy p { color: var(--muted); }
+    .email-link { color: var(--accent); font-weight: 700; text-decoration: none; overflow-wrap: anywhere; }
+    form { display: grid; gap: 13px; }
+    label { color: #42516a; font-size: .88rem; font-weight: 700; }
+    input, textarea { width: 100%; margin-top: 5px; padding: 12px 14px; border: 1px solid #d7dee8; border-radius: 9px; background: #fbfcfe; color: var(--ink); font: inherit; }
+    textarea { min-height: 130px; resize: vertical; }
+    form button { justify-self: start; cursor: pointer; font: inherit; }
+    .form-note { min-height: 22px; margin: 0; color: var(--muted); font-size: .85rem; }
+    footer { padding: 26px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: .88rem; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    @media (max-width: 850px) {
+      .hero-grid { gap: 40px; }
+      .skills-grid { grid-template-columns: repeat(2, 1fr); }
+      .focus-grid { grid-template-columns: repeat(2, 1fr); }
+      .contact-panel { gap: 28px; }
     }
-}
-
-</style>
+    @media (max-width: 680px) {
+      .container { width: min(100% - 36px, 540px); }
+      .nav { min-height: 68px; }
+      .menu-toggle { display: inline-grid; place-items: center; }
+      .nav-links {
+        display: none; position: absolute; top: 67px; left: 0; right: 0;
+        padding: 14px; border: 1px solid var(--line); border-radius: 14px;
+        background: var(--paper); box-shadow: var(--shadow);
+      }
+      .nav-links.open { display: grid; gap: 0; }
+      .nav-links a { display: block; padding: 11px 10px; }
+      .hero { padding: 58px 0 65px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 34px; text-align: center; }
+      .hero-copy { margin-left: auto; margin-right: auto; font-size: 1rem; }
+      .eyebrow { justify-content: center; }
+      .actions { justify-content: center; }
+      .portrait-wrap { justify-self: center; width: 205px; }
+      .location { margin-top: 20px; }
+      section { padding: 60px 0; }
+      .section-head { margin-bottom: 25px; }
+      .about-panel, .contact-panel { padding: 24px; }
+      .experience-card { grid-template-columns: 1fr; gap: 8px; padding: 23px; }
+      .contact-panel { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 430px) {
+      .skills-grid, .focus-grid { grid-template-columns: 1fr; }
+      .info-card { min-height: auto; }
+      .button { width: 100%; }
+      .footer-inner { flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+    }
+  </style>
 </head>
-
 <body>
+  <a href="#main" class="skip-link" style="position:absolute;left:-9999px;top:auto;">Skip to content</a>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main navigation">
+      <a class="brand" href="#home">Mahmudul<span>.</span></a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Expertise</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#work">Focus areas</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-<nav>
-<div class="container nav-container">
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Infrastructure · Storage · Systems</div>
+          <h1>Mahmudul Hasan</h1>
+          <p class="hero-role">Infrastructure &amp; Storage Engineer</p>
+          <p class="hero-copy">I work with enterprise IT infrastructure, storage administration and systems operations, with a focus on reliable services, practical problem-solving and continuous improvement.</p>
+          <div class="actions">
+            <a class="button" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="#experience">Explore experience</a>
+          </div>
+          <p class="location"><span aria-hidden="true">●</span> Dhaka, Bangladesh</p>
+        </div>
+        <div class="portrait-wrap">
+          <img class="portrait" src="pic.png" alt="Portrait of Mahmudul Hasan" width="580" height="580">
+        </div>
+      </div>
+    </section>
 
-<div class="logo">Mahmudul Hasan</div>
+    <section id="about">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">A little about me</p>
+          <h2 class="section-title">Building reliable technology foundations.</h2>
+        </div>
+        <div class="about-panel">
+          <p>I am an engineering professional with experience supporting enterprise IT infrastructure, storage platforms and system operations. My work involves maintaining dependable technology services, monitoring infrastructure, supporting capacity planning and responding to operational challenges. I value clear communication, thoughtful troubleshooting and solutions that make critical systems more resilient.</p>
+        </div>
+      </div>
+    </section>
 
-<div class="hamburger" id="hamburger">☰</div>
+    <section id="skills">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Technical toolkit</p>
+          <h2 class="section-title">Areas of expertise</h2>
+          <p class="section-intro">The platforms and technologies represented in my infrastructure experience.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="info-card"><span class="card-mark" aria-hidden="true">01</span><h3>Enterprise Storage</h3><p>NetApp, IBM Storage, SAN and NAS environments.</p></article>
+          <article class="info-card"><span class="card-mark" aria-hidden="true">02</span><h3>Operating Systems</h3><p>Linux and Windows system administration.</p></article>
+          <article class="info-card"><span class="card-mark" aria-hidden="true">03</span><h3>Networking</h3><p>TCP/IP fundamentals, routing and switching.</p></article>
+          <article class="info-card"><span class="card-mark" aria-hidden="true">04</span><h3>Automation</h3><p>Python and shell scripting for operational tasks.</p></article>
+        </div>
+      </div>
+    </section>
 
-<ul id="menu">
-    <li><a href="#about">About</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#experience">Experience</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#contact">Contact</a></li>
-</ul>
+    <section id="experience">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Career journey</p>
+          <h2 class="section-title">Professional experience</h2>
+        </div>
+        <div class="experience-list">
+          <article class="experience-card">
+            <div class="date">2025 — Present</div>
+            <div>
+              <h3>Assistant Director (ICT)</h3>
+              <p class="company">Bangladesh Bank</p>
+              <p>Working with enterprise storage infrastructure, system monitoring, capacity planning and incident management in a mission-critical environment.</p>
+            </div>
+          </article>
+          <article class="experience-card">
+            <div class="date">2022 — 2025</div>
+            <div>
+              <h3>Assistant System Administrator</h3>
+              <p class="company">Janata Bank PLC</p>
+              <p>Supported infrastructure operations through system deployment, maintenance and technical support.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-</div>
-</nav>
+    <section id="work">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">What I work on</p>
+          <h2 class="section-title">Infrastructure focus areas</h2>
+          <p class="section-intro">Key areas of practice across enterprise technology environments.</p>
+        </div>
+        <div class="focus-grid">
+          <article class="info-card focus-card"><span class="card-mark" aria-hidden="true">A</span><h3>Storage administration</h3><p>Supporting enterprise storage platforms, availability and performance.</p></article>
+          <article class="info-card focus-card"><span class="card-mark" aria-hidden="true">B</span><h3>Infrastructure operations</h3><p>Monitoring systems and supporting dependable day-to-day operations.</p></article>
+          <article class="info-card focus-card"><span class="card-mark" aria-hidden="true">C</span><h3>Operational automation</h3><p>Using scripting to simplify repeatable tasks and improve efficiency.</p></article>
+        </div>
+      </div>
+    </section>
 
-<header>
-<div class="container hero">
+    <section id="contact">
+      <div class="container">
+        <div class="contact-panel">
+          <div class="contact-copy">
+            <p class="section-kicker">Contact</p>
+            <h2 class="section-title">Let's connect.</h2>
+            <p>Have a professional enquiry or want to discuss infrastructure and technology? Feel free to send me a message.</p>
+            <p><a class="email-link" href="mailto:mahmuud.bb@gmail.com">mahmuud.bb@gmail.com</a></p>
+          </div>
+          <form action="https://formspree.io/f/xjgdqbpa" method="POST">
+            <label for="email">Your email
+              <input id="email" type="email" name="email" placeholder="name@example.com" autocomplete="email" required>
+            </label>
+            <label for="message">Message
+              <textarea id="message" name="message" placeholder="Write your message..." required></textarea>
+            </label>
+            <button class="button" type="submit">Send message <span aria-hidden="true">↗</span></button>
+            <p class="form-note">Your message will be sent using the secure form service.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
 
-<div class="hero-text">
-<h1>Mahmudul Hasan</h1>
-<h2>Infrastructure & Storage Engineer</h2>
-<p>
-Experienced in enterprise IT infrastructure, storage administration, and system operations.
-</p>
+  <footer>
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Mahmudul Hasan. All rights reserved.</span>
+      <span>Dhaka, Bangladesh</span>
+    </div>
+  </footer>
 
-<a href="#contact" class="btn">Get In Touch</a>
-</div>
+  <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
 
-<div class="hero-image">
-<img src="pic.png" alt="Mahmudul Hasan">
-</div>
-
-</div>
-</header>
-
-<section id="about">
-<div class="container">
-<h2 class="section-title">About Me</h2>
-<p style="text-align:center;max-width:700px;margin:auto;color:#475569">
-I am an engineering professional with experience in enterprise IT infrastructure, storage administration, and system operations. I enjoy solving technical challenges, improving service reliability, and supporting mission-critical environments.
-</p>
-</div>
-</section>
-
-<section id="skills">
-<div class="container">
-<h2 class="section-title">Technical Skills</h2>
-<div class="skills">
-
-<div class="card">
-<h3>Enterprise Storage</h3>
-<p>NetApp, SAN, NAS, IBM</p>
-</div>
-
-<div class="card">
-<h3>Operating Systems</h3>
-<p>Linux, Windows</p>
-</div>
-
-<div class="card">
-<h3>Networking</h3>
-<p>TCP/IP, Routing, Switching</p>
-</div>
-
-<div class="card">
-<h3>Automation</h3>
-<p>Python, Shell Scripting</p>
-</div>
-
-</div>
-</div>
-</section>
-
-<section id="experience">
-<div class="container">
-<h2 class="section-title">Experience</h2>
-<div class="timeline">
-
-<div class="timeline-item">
-<h3>Assistant Director (ICT)</h3>
-<p><strong>Bangladesh Bank</strong></p>
-<p>2025 – Present</p>
-<p>Managing enterprise storage infrastructure, monitoring systems, capacity planning, and incident management.</p>
-</div>
-
-<div class="timeline-item">
-<h3>Assistant System Administrator</h3>
-<p><strong>Janata Bank PLC</strong></p>
-<p>2022 – 2025</p>
-<p>Handled deployment, system maintenance, and infrastructure support operations.</p>
-</div>
-
-</div>
-</div>
-</section>
-
-<section id="projects">
-<div class="container">
-<h2 class="section-title">Projects</h2>
-<div class="projects">
-
-<div class="card">
-<h3>NetApp Storage Administration</h3>
-<p>Managed enterprise storage systems and performance optimization.</p>
-</div>
-
-<div class="card">
-<h3>Infrastructure Monitoring</h3>
-<p>Implemented proactive monitoring and alerting systems.</p>
-</div>
-
-<div class="card">
-<h3>Automation Scripts</h3>
-<p>Developed scripts to reduce manual operational tasks.</p>
-</div>
-
-</div>
-</div>
-</section>
-<section id="contact">
-<div class="container contact">
-<h2 class="section-title">Contact</h2>
-
-<form action="https://formspree.io/f/xjgdqbpa" method="POST"
-style="max-width:500px;margin:auto;display:flex;flex-direction:column;gap:12px;">
-
-<input type="email" name="email" placeholder="Your Email" required
-style="padding:10px;border-radius:8px;border:1px solid #ccc;">
-
-<textarea name="message" placeholder="Drop your message and tell me about yourself" rows="5" required
-style="padding:10px;border-radius:8px;border:1px solid #ccc;"></textarea>
-
-<button type="submit"
-style="padding:12px;background:#2563eb;color:white;border:none;border-radius:8px;">
-Send Message
-</button>
-
-</form>
-
-</div>
-
-<div class="container contact">
-
-
-<p>Email: mahmuud.bb@gmail.com</p>
-
-
-</div>
-</section>
-
-<footer>
-© 2026 Mahmudul Hasan | Dhaka, Bangladesh
-</footer>
-
-<!-- JS: FIX MENU -->
-<script>
-const menu = document.getElementById("menu");
-const hamburger = document.getElementById("hamburger");
-
-/* toggle */
-hamburger.addEventListener("click", () => {
-    menu.classList.toggle("active");
-});
-
-/* click outside close */
-document.addEventListener("click", (e) => {
-    if(!menu.contains(e.target) && !hamburger.contains(e.target)){
-        menu.classList.remove("active");
+    function closeMenu() {
+      navLinks.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "Open navigation");
+      menuToggle.textContent = "☰";
     }
-});
 
-/* close on link click */
-document.querySelectorAll("#menu a").forEach(link => {
-    link.addEventListener("click", () => {
-        menu.classList.remove("active");
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+      menuToggle.textContent = isOpen ? "×" : "☰";
     });
-});
-</script>
 
+    navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", closeMenu));
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape") closeMenu();
+    });
+    document.addEventListener("click", event => {
+      if (!navLinks.contains(event.target) && !menuToggle.contains(event.target)) closeMenu();
+    });
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
