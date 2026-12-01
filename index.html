@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8fafc">
-  <meta name="description" content="Mahmudul Hasan — Infrastructure and Storage Engineer with experience in enterprise IT infrastructure, storage administration and systems operations.">
+  <meta name="description" content="Mahmudul Hasan is an Assistant Director (ICT) at Bangladesh Bank, with experience in enterprise IT infrastructure, storage administration and systems operations.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Mahmudul Hasan | Infrastructure & Storage Engineer">
-  <meta property="og:description" content="Enterprise IT infrastructure, storage administration and systems operations.">
-  <title>Mahmudul Hasan | Infrastructure &amp; Storage Engineer</title>
+  <meta property="og:title" content="Mahmudul Hasan | IT Infrastructure & Storage Operations">
+  <meta property="og:description" content="Assistant Director (ICT) at Bangladesh Bank | Enterprise infrastructure, storage platforms and systems operations.">
+  <title>Mahmudul Hasan | IT Infrastructure &amp; Storage Operations</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -42,6 +42,8 @@
       outline-offset: 3px;
     }
     .container { width: min(1100px, calc(100% - 48px)); margin: 0 auto; }
+    .skip-link { position: absolute; top: 8px; left: -9999px; z-index: 100; padding: 10px 14px; border-radius: 8px; background: var(--ink); color: #fff; }
+    .skip-link:focus { left: 12px; }
     .site-header {
       position: sticky; top: 0; z-index: 20;
       background: rgba(248, 250, 252, .9);
@@ -59,8 +61,11 @@
       color: var(--ink); border-radius: 10px; width: 44px; height: 44px;
       font-size: 1.25rem; cursor: pointer;
     }
-    .hero { padding: 94px 0 88px; }
+    .hero { position: relative; overflow: hidden; padding: 104px 0 96px; background: radial-gradient(ellipse at 84% 18%, rgba(49,94,251,.09), transparent 34%), linear-gradient(180deg, #fff 0%, #f8fafc 100%); }
     .hero-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(230px, .65fr); align-items: center; gap: 72px; }
+    .hero-content { position: relative; z-index: 1; }
+    .hero-highlights { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 26px; }
+    .hero-highlights span { padding: 7px 11px; border: 1px solid #e3e9f2; border-radius: 999px; background: rgba(255,255,255,.75); color: #536176; font-size: .78rem; font-weight: 600; }
     .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--accent); font-size: .78rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
     .eyebrow::before { content: ""; width: 24px; height: 1px; background: currentColor; }
     h1, h2, h3, p { margin-top: 0; }
@@ -72,9 +77,9 @@
     .button { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; gap: 9px; padding: 0 19px; border: 1px solid var(--accent); border-radius: 10px; background: var(--accent); color: #fff; font-weight: 700; text-decoration: none; transition: transform .2s, box-shadow .2s, background .2s; }
     .button:hover { transform: translateY(-2px); box-shadow: 0 9px 22px rgba(49, 94, 251, .18); }
     .button.secondary { border-color: var(--line); background: var(--paper); color: var(--ink); }
-    .portrait-wrap { justify-self: end; position: relative; width: min(290px, 100%); }
-    .portrait-wrap::before { content: ""; position: absolute; inset: 18px -18px -18px 18px; border: 1px solid #cbd5e1; border-radius: 28px; }
-    .portrait { position: relative; display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 24px; background: var(--soft); box-shadow: var(--shadow); }
+    .portrait-wrap { justify-self: end; position: relative; width: min(290px, 100%); padding: 9px; border: 1px solid rgba(203,213,225,.75); border-radius: 31px; background: rgba(255,255,255,.72); box-shadow: 0 22px 60px rgba(23,32,51,.09); }
+    .portrait-wrap::before { content: ""; position: absolute; inset: 22px -17px -17px 22px; z-index: -1; border: 1px solid #cbd5e1; border-radius: 28px; }
+    .portrait { position: relative; display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 23px; background: var(--soft); }
     .location { margin: 25px 0 0; color: var(--muted); font-size: .9rem; }
     .location span { color: #16a36a; margin-right: 7px; }
     section { padding: 78px 0; }
@@ -84,6 +89,10 @@
     .section-intro { margin-bottom: 0; color: var(--muted); }
     .about-panel { padding: 34px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); box-shadow: var(--shadow); }
     .about-panel p { max-width: 900px; margin: 0; color: #536176; font-size: 1.04rem; }
+    .education-card { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 26px 30px; border: 1px solid var(--line); border-radius: 15px; background: var(--paper); }
+    .education-card h3 { margin: 0 0 4px; font-size: 1.12rem; }
+    .education-card p { margin: 0; color: var(--muted); }
+    .education-year { color: var(--accent); font-size: .88rem; font-weight: 700; white-space: nowrap; }
     .skills-grid, .focus-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
     .info-card { min-height: 175px; padding: 24px; border: 1px solid var(--line); border-radius: 15px; background: var(--paper); transition: transform .2s, box-shadow .2s; }
     .info-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
@@ -129,6 +138,7 @@
       .nav-links a { display: block; padding: 11px 10px; }
       .hero { padding: 58px 0 65px; }
       .hero-grid { grid-template-columns: 1fr; gap: 34px; text-align: center; }
+      .hero-highlights { justify-content: center; }
       .hero-copy { margin-left: auto; margin-right: auto; font-size: 1rem; }
       .eyebrow { justify-content: center; }
       .actions { justify-content: center; }
@@ -138,6 +148,7 @@
       .section-head { margin-bottom: 25px; }
       .about-panel, .contact-panel { padding: 24px; }
       .experience-card { grid-template-columns: 1fr; gap: 8px; padding: 23px; }
+      .education-card { align-items: flex-start; flex-direction: column; gap: 8px; padding: 23px; }
       .contact-panel { grid-template-columns: 1fr; }
     }
     @media (max-width: 430px) {
@@ -152,7 +163,7 @@
   </style>
 </head>
 <body>
-  <a href="#main" class="skip-link" style="position:absolute;left:-9999px;top:auto;">Skip to content</a>
+  <a href="#main" class="skip-link">Skip to content</a>
   <header class="site-header">
     <nav class="container nav" aria-label="Main navigation">
       <a class="brand" href="#home">Mahmudul<span>.</span></a>
@@ -161,6 +172,7 @@
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Expertise</a></li>
         <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
         <li><a href="#work">Focus areas</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -170,15 +182,16 @@
   <main id="main">
     <section class="hero" id="home">
       <div class="container hero-grid">
-        <div>
-          <div class="eyebrow">Infrastructure · Storage · Systems</div>
+        <div class="hero-content">
+          <div class="eyebrow">Information &amp; Communication Technology</div>
           <h1>Mahmudul Hasan</h1>
-          <p class="hero-role">Infrastructure &amp; Storage Engineer</p>
-          <p class="hero-copy">I work with enterprise IT infrastructure, storage administration and systems operations, with a focus on reliable services, practical problem-solving and continuous improvement.</p>
+          <p class="hero-role">Assistant Director (ICT) · Bangladesh Bank</p>
+          <p class="hero-copy">IT infrastructure professional focused on enterprise storage, systems administration and operational resilience. I bring a practical, service-oriented approach to maintaining dependable technology environments and supporting the systems that organisations rely on.</p>
           <div class="actions">
-            <a class="button" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
-            <a class="button secondary" href="#experience">Explore experience</a>
+            <a class="button" href="#experience">View experience <span aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="#contact">Contact me</a>
           </div>
+          <div class="hero-highlights" aria-label="Professional focus"><span>Enterprise Storage</span><span>Systems Operations</span><span>Infrastructure Reliability</span></div>
           <p class="location"><span aria-hidden="true">●</span> Dhaka, Bangladesh</p>
         </div>
         <div class="portrait-wrap">
@@ -191,10 +204,10 @@
       <div class="container">
         <div class="section-head">
           <p class="section-kicker">A little about me</p>
-          <h2 class="section-title">Building reliable technology foundations.</h2>
+          <h2 class="section-title">Technology operations grounded in reliability.</h2>
         </div>
         <div class="about-panel">
-          <p>I am an engineering professional with experience supporting enterprise IT infrastructure, storage platforms and system operations. My work involves maintaining dependable technology services, monitoring infrastructure, supporting capacity planning and responding to operational challenges. I value clear communication, thoughtful troubleshooting and solutions that make critical systems more resilient.</p>
+          <p>I am an IT professional with experience across banking-sector technology operations, enterprise infrastructure and storage administration. In my current role at Bangladesh Bank, I contribute to the operation and support of technology infrastructure in a high-availability environment. Previously, I supported systems administration at Janata Bank PLC. Across these roles, I have developed a disciplined approach to operational support, troubleshooting, service continuity and collaboration. I value clear communication, sound technical judgement and continuous improvement.</p>
         </div>
       </div>
     </section>
@@ -204,7 +217,7 @@
         <div class="section-head">
           <p class="section-kicker">Technical toolkit</p>
           <h2 class="section-title">Areas of expertise</h2>
-          <p class="section-intro">The platforms and technologies represented in my infrastructure experience.</p>
+          <p class="section-intro">Core platforms and technical disciplines relevant to my work in enterprise IT operations.</p>
         </div>
         <div class="skills-grid">
           <article class="info-card"><span class="card-mark" aria-hidden="true">01</span><h3>Enterprise Storage</h3><p>NetApp, IBM Storage, SAN and NAS environments.</p></article>
@@ -227,7 +240,7 @@
             <div>
               <h3>Assistant Director (ICT)</h3>
               <p class="company">Bangladesh Bank</p>
-              <p>Working with enterprise storage infrastructure, system monitoring, capacity planning and incident management in a mission-critical environment.</p>
+              <p>Contributing to enterprise ICT operations, with a focus on storage infrastructure, system monitoring, capacity considerations and operational support. Working in a critical institutional environment has reinforced the importance of service continuity, disciplined processes and effective technical coordination.</p>
             </div>
           </article>
           <article class="experience-card">
@@ -235,10 +248,23 @@
             <div>
               <h3>Assistant System Administrator</h3>
               <p class="company">Janata Bank PLC</p>
-              <p>Supported infrastructure operations through system deployment, maintenance and technical support.</p>
+              <p>Supported day-to-day IT infrastructure and systems administration, including deployment, routine maintenance, troubleshooting and technical support. Worked to maintain stable services and resolve operational issues in a banking environment.</p>
             </div>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Academic background</p>
+          <h2 class="section-title">Education</h2>
+        </div>
+        <article class="education-card">
+          <div><h3>Bachelor of Science in Computer Science and Engineering</h3><p>Chittagong University of Engineering &amp; Technology (CUET)</p></div>
+          <span class="education-year">Undergraduate degree</span>
+        </article>
       </div>
     </section>
 
@@ -263,7 +289,7 @@
           <div class="contact-copy">
             <p class="section-kicker">Contact</p>
             <h2 class="section-title">Let's connect.</h2>
-            <p>Have a professional enquiry or want to discuss infrastructure and technology? Feel free to send me a message.</p>
+            <p>For professional enquiries, collaboration or conversations about enterprise IT infrastructure and technology operations, you are welcome to get in touch.</p>
             <p><a class="email-link" href="mailto:mahmuud.bb@gmail.com">mahmuud.bb@gmail.com</a></p>
           </div>
           <form action="https://formspree.io/f/xjgdqbpa" method="POST">
